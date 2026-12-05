@@ -10,6 +10,7 @@ GTCO - County
 GTMETSTA - Metropolitan status
 
 Economic Indicators
+
 PESEX - Sex
 PRTAGE - Age
 PEEDUCA - Level of educational attainment
