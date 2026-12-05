@@ -12,6 +12,8 @@ GTMETSTA - Metropolitan status
 Economic Indicators
 
 PESEX - Sex
+  1 - Male
+  2 - Female
 PRTAGE - Age
 PEEDUCA - Level of educational attainment
 PECYC - Years of college credit completed
