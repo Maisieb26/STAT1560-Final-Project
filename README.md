@@ -18,10 +18,7 @@ The research question guiding this project is, where do gender gaps persist in t
 ## Programming Design 
 
 ## Functions
-
-<img width="492" height="399" alt="Screenshot 2026-12-06 at 12 56 12 PM" src="https://github.com/user-attachments/assets/af28ff93-8068-41fc-b228-809193a9aec5" />
-
-
+<img width="519" height="399" alt="Screenshot 2026-12-06 at 2 28 19 PM" src="https://github.com/user-attachments/assets/fa7bcfce-8e6b-4fe5-b2ba-d70fd84a1202" />
 
 
 ## Tests & Checks 
