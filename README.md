@@ -20,6 +20,20 @@ The research question guiding this project is, where do gender gaps persist in t
 ## Functions
 <img width="519" height="399" alt="Screenshot 2026-12-06 at 2 28 19 PM" src="https://github.com/user-attachments/assets/fa7bcfce-8e6b-4fe5-b2ba-d70fd84a1202" />
 
+### Nation Gender Plot Function
+Input options
+- Level of educational attainment
+- College credit completed
+- Minimum wage flag
+- Duration of job seeking
+- Duration of layoff
+- Reason for unemployment
+- More than one job
+- Usual weekly hours at main job
+- Telephone access
+- Weekly earnings
+- Total annual paid weeks
+
 
 ## Tests & Checks 
 
