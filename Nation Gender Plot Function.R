@@ -9,8 +9,12 @@
 #' @return plot of economic indicator by gender 
   
 nation_gender_plot_function <- function(indicator) {
+
+  if(class(indicator) != "character") {
+    stop ("Input must be a character string")
+  }
   
-  if (indicator == "Level of educational attainment") {
+  else if (indicator == "Level of educational attainment") {
     
     #Data
     educational_attainment_data <- cleaned_data %>% group_by(peeduca, pesex) %>%
@@ -227,7 +231,7 @@ nation_gender_plot_function <- function(indicator) {
     return(paid_weeks_plot_gender)
     
   } else {
-      print("The indicator you have selected is not an option")
+      stop ("The indicator you have selected is not an option")
     }
   
   }
