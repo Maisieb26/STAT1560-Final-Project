@@ -28,7 +28,7 @@ nation_gender_plot_function <- function(indicator) {
     educational_attainment_plot_gender <- ggplot(na.omit(educational_attainment_data)) +
       geom_col(aes(x = peeduca, y = total, fill = pesex), position = "dodge", width = 0.4) +
       labs(title = "Educational Attainment Frequency in Total Sample by Gender", 
-           x = "Educational Attainment", y = "Total Counts") + 
+           x = "Educational Attainment", y = "Total Counts", fill = "Gender") + 
       theme_minimal() +
       theme(plot.title = element_text(face = "bold")) 
     
