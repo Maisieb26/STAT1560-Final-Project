@@ -49,7 +49,8 @@ Input options
 ## Future Directions
 One approach to conveying this program to a broader audience and making the tools more accessible is to convert these functions into an app. I have designed an app layout that could be used to easily convey the results of this analysis. 
 
-<img width="704" height="428" alt="Screenshot 2026-12-09 at 7 17 16 PM" src="https://github.com/user-attachments/assets/a542fedd-d918-4a8f-9335-06d763dc02d2" />
+<img width="735" height="444" alt="Screenshot 2026-12-09 at 7 47 31 PM" src="https://github.com/user-attachments/assets/d036d4e1-194e-462b-8102-f9987e285cea" />
+
 
 ## Resources
 - https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html
