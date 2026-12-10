@@ -34,7 +34,9 @@ The goal of this analysis was to use Current Population Survey data to identify 
 
 
 ### Reproducibility 
+To reproduce this analysis, download the October 2026 Current Population Survey dataset from the United States Census Bureau website. Using this data, rung the data cleaning script. Then, run the nation gender plot and state gender plot functions to create visualizations based on input. Then, run the state gender test and nation gender test functions to generate test results using the data. Finally, run the national results and state results scripts to create readable results tables.
 
+The goal of this analysis was to allow the program to be applied to new datasets. The Census Bureau releases the Current Population survey each month, therefore, gender gaps can be reassessed with new data using this analysis. To do so, this would require downloading the new data, and following the steps outlined above. This analysis can be applied to any Current Population Survey dataset. 
 
 ### Results & Interpretation 
 
