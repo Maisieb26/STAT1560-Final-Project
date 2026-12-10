@@ -18,9 +18,9 @@ PECYC - Years of college credit completed
 PRERNMIN - Minimum wage rate flag
 PELKDUR - Duration of job seeking
 PELAYDUR - Duration of layoff
-PRUNTYPE - Reason for unemployment (Visual completed, gender completed, needs clarity)
-PEMJOT - More than one job (Visual completed, gender completed)
-PEHRUSL1 - Usual hours worked weekly at main job (Visual completed, gender completed, needs clarity)
-HETELHHD - Telephone in house/apartment (Visual completed, gender completed)
-PTERNWA - Weekly earnings (Visual completed, gender completed, needs clarity) 
-PEERNWKP - Weeks a year you get paid for (Visual completed, gender completed, needs clarity)
+PRUNTYPE - Reason for unemployment
+PEMJOT - More than one job
+PEHRUSL1 - Usual hours worked weekly at main job 
+HETELHHD - Telephone in house/apartment 
+PTERNWA - Weekly earnings 
+PEERNWKP - Weeks a year you get paid for 
