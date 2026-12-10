@@ -11,15 +11,15 @@ cleaned_data$pesex <- factor(cleaned_data$pesex, levels = c(1, 2), labels = c("M
 
 #Create minimum wage factor (above/below)
 cleaned_data$prernmin <- factor(cleaned_data$prernmin, levels = c(-1, 1), 
-                                     labels = c("Greater than $7.25", "$7.25 or less"))
+                                labels = c("Greater than $7.25", "$7.25 or less"))
 
 #Create unemployment reason factor (lists reasons)
 cleaned_data$pruntype <- factor(cleaned_data$pruntype, 
-                                       levels = c(1, 2, 3, 4, 5, 6),
-                                       labels = c("Job Loser/On Layoff", 
-                                                  "Other Job Loser",
-                                                  "Temp. Job Ended", "Job Leaver",
-                                                  "Re-entrant", "New-entrant"))
+                                levels = c(1, 2, 3, 4, 5, 6),
+                                labels = c("Job Loser/On Layoff", 
+                                           "Other Job Loser",
+                                           "Temp. Job Ended", "Job Leaver",
+                                           "Re-entrant", "New-entrant"))
 
 #Create more than one job factor (yes/no)
 cleaned_data$pemjot <- factor(cleaned_data$pemjot, levels = c(1, 2), 
@@ -27,16 +27,16 @@ cleaned_data$pemjot <- factor(cleaned_data$pemjot, levels = c(1, 2),
 
 #Create telephone factor (yes/no)
 cleaned_data$hetelhhd <- factor(cleaned_data$hetelhhd, levels = c(1, 2), 
-                                   labels = c("Yes", "No"))
+                                labels = c("Yes", "No"))
 
 #Create region factor
 cleaned_data$gediv <- factor(cleaned_data$gediv, levels = c(1, 2, 3, 4, 5, 6,
-                                                                  7, 8, 9), 
-                                labels = c("New England", "Middle Atlantic",
-                                           "East North Central", "West North Central",
-                                           "South Atlantic", "East South Central",
-                                           "West South Central", "Mountain",
-                                           "Pacific"))
+                                                            7, 8, 9), 
+                             labels = c("New England", "Middle Atlantic",
+                                        "East North Central", "West North Central",
+                                        "South Atlantic", "East South Central",
+                                        "West South Central", "Mountain",
+                                        "Pacific"))
 
 #Create state factor
 cleaned_data$gestfips <- factor(cleaned_data$gestfips, levels = c(1, 2, 4, 5, 6, 8, 9,
@@ -53,3 +53,6 @@ cleaned_data$gestfips <- factor(cleaned_data$gestfips, levels = c(1, 2, 4, 5, 6,
                                            "NE", "NV", "NH", "NJ", "NM", "NY", "NC", "ND", "OH",
                                            "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT",
                                            "VT", "VA", "WA", "WV", "WI", "WY"))
+
+#Removing -1 values, which indicates missing
+cleaned_data[cleaned_data == -1] <- NA
