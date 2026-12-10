@@ -8,7 +8,8 @@
 #' @return plot of economic indicator by gender 
 
 nation_gender_plot_function <- function(indicator) {
-  
+
+  #Ensuring that input is valid
   if(class(indicator) != "character") {
     stop ("Input must be a character string")
   }
@@ -231,7 +232,8 @@ nation_gender_plot_function <- function(indicator) {
       theme(plot.title = element_text(face = "bold"))
     
     return(paid_weeks_plot_gender)
-    
+
+    #If input is not an indictor, print error
   } else {
       stop ("The indicator you have selected is not an option")
     }
