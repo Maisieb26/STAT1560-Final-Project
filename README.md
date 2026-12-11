@@ -45,8 +45,12 @@ One approach to conveying this program to a broader audience and making the tool
 
 <img width="735" height="444" alt="Screenshot 2026-12-09 at 7 47 31 PM" src="https://github.com/user-attachments/assets/d036d4e1-194e-462b-8102-f9987e285cea" />
 
+### Libraries
+Before running this analysis, ensure that you have installed and loaded the following packages.
+- Data Manipulation: dplyr
+- Data Visualization: ggplot2, ggtext
 
-### Resources
+### Digital Sources
 - https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html
 - https://www.weforum.org/publications/global-gender-gap-report-2026
 - https://www.statista.com/topics/11801/gender-inequality-in-the-united-states/?srsltid=AYCX9vIKiyVzgrA-kD
