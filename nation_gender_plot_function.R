@@ -26,7 +26,7 @@ nation_gender_plot_function <- function(indicator) {
       geom_col(aes(x = peeduca, y = total, fill = pesex), position = "dodge", width = 0.4) +
       labs(title = "Educational Attainment Frequency in Total Sample by Gender", 
            x = "Educational Attainment", y = "Total Counts", fill = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold")) 
     
@@ -45,7 +45,7 @@ nation_gender_plot_function <- function(indicator) {
         geom_col(aes(x = pecyc, y = total, fill = pesex), position = "dodge", width = 0.4) +
         labs(title = "Years of College Credit in Total Sample by Gender", 
              x = "Years of College Credit", y = "Total Counts", fill = "Gender") + 
-        scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+        scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
         theme_minimal() +
         theme(plot.title = element_text(face = "bold")) 
       
@@ -63,7 +63,7 @@ nation_gender_plot_function <- function(indicator) {
       geom_col(aes(x = prernmin, y = total, fill = pesex), position = "dodge", width = 0.4) +
       labs(title = "Minimum Wage Flag by Gender", 
            x = "Minimum Wage Flag", y = "Total Counts", fill = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold")) 
     
@@ -81,7 +81,7 @@ nation_gender_plot_function <- function(indicator) {
                alpha = 0.8) +
       labs(title = "Duration of Job Seeking in Total Sample by Gender", 
            x = "Duration of Job Seeking (Weeks)", y = "Total Counts", fill = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold")) 
     
@@ -101,7 +101,7 @@ nation_gender_plot_function <- function(indicator) {
                alpha = 0.7) +
       labs(title = "Duration of Layoff in Total Sample by Gender", 
            x = "Duration of Layoff (Weeks)", y = "Total Counts", fill = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold")) 
     
@@ -120,7 +120,7 @@ nation_gender_plot_function <- function(indicator) {
       geom_col(aes(x = pruntype, y = total, fill = pesex), position = "dodge", width = 0.4) +
       labs(title = "Reason for Unemployment in Total Sample by Gender", 
            x = "Reason", y = "Total Counts", fill = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold")) +
       theme(axis.text.x = element_text(size = 7))
@@ -140,7 +140,7 @@ nation_gender_plot_function <- function(indicator) {
       geom_col(aes(x = pemjot, y = total, fill = pesex), position = "dodge", width = 0.4) +
       labs(title = "More than One Job in Total Sample by Gender", 
            x = "", y = "Total Counts", fill = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold"))
     
@@ -161,7 +161,7 @@ nation_gender_plot_function <- function(indicator) {
       labs(title = "Usual Hours Worked Weekly at Main Job by Gender", 
            x = "Usual weekly hours worked per week (-1 represents hours varying)", 
            y = "Total Counts", fill = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold"))
     
@@ -181,7 +181,7 @@ nation_gender_plot_function <- function(indicator) {
       labs(title = "Telephone in house/apartment by Gender", 
            x = "", 
            y = "Total Counts", fill = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold"))
     
@@ -207,7 +207,7 @@ nation_gender_plot_function <- function(indicator) {
       labs(title = "Weekly Earnings by Gender", 
            x = "Weekly Earnings (Dollars)", 
            y = "Total Counts", colour = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold"))
     
@@ -227,7 +227,7 @@ nation_gender_plot_function <- function(indicator) {
       labs(title = "Paid Weeks in Year by Gender", 
            x = "Weeks", 
            y = "Total Counts", colour = "Gender") + 
-      scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+      scale_fill_discrete(labels = c("Male", "Female"), type = c("#62c8d3", "#007191" )) +
       theme_minimal() +
       theme(plot.title = element_text(face = "bold"))
     
