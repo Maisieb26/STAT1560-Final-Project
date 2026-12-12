@@ -3,11 +3,8 @@ The raw CSV file was cleaned to include the following variables that are relevan
 
 Location Indicators
 
-GEREG - Region
 GEDIV - Division 
 GESTFIPS - State
-GTCO - County 
-GTMETSTA - Metropolitan status
 
 Economic Indicators
 
