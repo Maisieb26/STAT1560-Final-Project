@@ -36,13 +36,15 @@ The programming design is visualized below. The analysis takes in raw data, perf
 
 The approach to constructing this pipeline ensured that code was behaving as expected. The functions and code chunks were built piece by piece, and built externally to the functions. For instance, the visualizations were first created individually, and then placed into the plotting functions. Similarly, the statistical tests that compute in the tests functions were created externally, then placed into functional form. 
 
-#### Data Cleaning Checks
+The data cleaning process involved manipulating the data to be more readable, which involved converting variables to factors. To ensure that this was correctly completed, I checked that each variable was the expected class. This code can be found in the tests.R script. 
 
-The data cleaning process involved manipulating the data to be more readable, which involved converting variables to factors. To ensure that this was correctly completed, I checked that each variable was the expected class
+For the functions, I added stops so that if the user inputs invalid input, the function prints an error. For instance, in the state gender test function, I add a check where if the inputs are not characters, the function stops and prints an error. To test the statistical test functions, I checked known cases that were calculated external to the function, and compared them to the function output, to ensure that the test functions were behaving as expected. For instance, I compared the calculated p-value for the minimum wage flag in California to the state test function output with these inputs. Additionally, I compared the calculated p-value for the level of educational attainment nationwide to the nation test function output. These tests ensured that the statistical methods were being calculated as expected within the function. 
 
-#### Functions Checks
+#### Plot Checks
 
 #### Results Checks 
+
+#### Another dataset check
 
 
 ### Reproducibility 
