@@ -18,6 +18,24 @@ testthat::expect_equal(class(cleaned_data$peernwkp), "integer")
 testthat::expect_equal(class(cleaned_data$gediv), "factor")
 testthat::expect_equal(class(cleaned_data$gestfips), "factor")
 
+#INPUT CHECKS
+#We expect errors because the input is invalid, the input must be a character string
+nation_gender_plot_function(10)
+nation_gender_test_function(10)
+
+state_gender_test_function(10, "NH")
+state_gender_test_function("Minumum wage flag", 10)
+
+state_gender_plot_function(10, "NH")
+state_gender_test_function("Minimum wage flag", 10)
+
+#We expect error because these indicators are not an option
+nation_gender_plot_function("Height")
+nation_gender_test_function("Height")
+
+state_gender_plot_function("Height", "NH")
+state_gender_test_function("Height", "NH")
+
 #FUNCTION CHECKS
 #State test function
 #One known case is the minimum wage flag indicator in California
