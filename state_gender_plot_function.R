@@ -12,7 +12,7 @@
 state_gender_plot_function <- function(indicator, state) {
 
   #Ensuring that the input is valid
-  if(class(indicator) != "character") {
+  if(class(indicator) != "character" | class(state) != "character") {
     stop ("Input must be a character string")
   }
   
