@@ -23,7 +23,9 @@ The data cleaning process involved removing unnecessary variables, converting ca
 
 <img width="851" height="270" alt="Screenshot 2026-12-09 at 8 32 59 PM" src="https://github.com/user-attachments/assets/de364c9a-03e4-4519-9460-583eeb5f9c20" />
 
-The goal of this analysis was to use Current Population Survey data to identify where gender gaps persist in the United States and in what variables, informing target areas for policy. The programming design is visualized below. The analysis takes in raw data, performs a data cleaning process that is outlined in the previous section, and then this data is used by four functions, which are described below. The state gender plot function allows users to input a state and economic indicator, which are listed below, and it generates a visualization of the data. Similarly, the nation gender plot function allows users to input an economic indicator, and it generates a nationwide visualization. These functions can be used to visually assess gender gaps across the United States. The state gender test function allows to user to input a state and economic indicator, and it prints the p-value associated with a statistical test comparing men and women in that location, in terms of the given indicator. The nation gender test function is similar, allowing the user to input an economic indicator, and it prints the p-value associated with a statistical test comparing men and women across the United States. The final step in the pipeline is to apply the test functions to create results dataframes. The national results and state results scripts create dataframes that present a summary of the results of the analysis, stating where statistically significant results were detected. These dataset can be used to quickly assess where gaps persist, and in what variables. Example output for the national results script is shown below. 
+The goal of this analysis was to use Current Population Survey data to identify where gender gaps persist in the United States and in what variables, informing target areas for policy. To implement a top-down approach, the project was broken down into subsections, each subsection was coded individually, and then combined to form the full data analysis pipeline. 
+
+The programming design is visualized below. The analysis takes in raw data, performs a data cleaning process that is outlined in the previous section, and then this data is used by four functions, which are described below. The state gender plot function allows users to input a state and economic indicator, which are listed below, and it generates a visualization of the data. Similarly, the nation gender plot function allows users to input an economic indicator, and it generates a nationwide visualization. These functions can be used to visually assess gender gaps across the United States. The state gender test function allows to user to input a state and economic indicator, and it prints the p-value associated with a statistical test comparing men and women in that location, in terms of the given indicator. The nation gender test function is similar, allowing the user to input an economic indicator, and it prints the p-value associated with a statistical test comparing men and women across the United States. The final step in the pipeline is to apply the test functions to create results dataframes. The national results and state results scripts create dataframes that present a summary of the results of the analysis, stating where statistically significant results were detected. These dataset can be used to quickly assess where gaps persist, and in what variables. Example output for the national results script is shown below. 
 
 
 <img width="624" height="228" alt="Screenshot 2026-12-09 at 8 27 05 PM" src="https://github.com/user-attachments/assets/26fb8414-f3ff-4563-bee2-6cf50f2fb266" />
@@ -31,6 +33,14 @@ The goal of this analysis was to use Current Population Survey data to identify 
 <img width="724" height="456" alt="Screenshot 2026-12-09 at 8 31 02 PM" src="https://github.com/user-attachments/assets/81672711-fb9b-4a46-8134-f00227cb5e68" />
 
 ### Tests & Checks 
+
+The approach to constructing this pipeline ensured that code was behaving as expected. The functions and code chunks were built piece by piece, and built externally to the functions. For instance, the visualizations were first created individually, and then placed into the plotting functions. Similarly, the statistical tests that compute in the tests functions were created externally, then placed into functional form. 
+
+#### Data Cleaning Checks
+
+#### Functions Checks
+
+#### Results Checks 
 
 
 ### Reproducibility 
