@@ -68,3 +68,41 @@ testthat:: expect_equal(nation_gender_test_function("Level of educational attain
 #FUNCTION CHECKS - PLOT FUNCTIONS
 #These checks ensure that the output of the plot functions matches expected results
 
+#Expected plot output for California and level of education is below
+educational_attainment_data <- cleaned_data %>%
+  subset(gestfips == "CA", ) %>%
+  group_by(peeduca, pesex) %>%
+  summarize(total = n()) %>% 
+  na.omit(educational_attainment_data) 
+
+educational_attainment_plot_gender <- ggplot(na.omit(educational_attainment_data)) +
+  geom_col(aes(x = peeduca, y = total, fill = pesex), position = "dodge", width = 0.4) +
+  labs(title = "Educational Attainment Frequency by Gender", 
+       subtitle = "CA",
+       x = "Educational Attainment", y = "Total Counts", fill = "Gender") + 
+  scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+  theme_minimal() +
+  theme(plot.title = element_text(face = "bold")) 
+
+educational_attainment_plot_gender
+#This is the output we expect when we run the state gender plot function
+state_gender_plot_function("Level of educational attainment", "CA")
+#The plots match
+
+#Expected plot output for nationwide duration of job seeking
+duration_job_seeking <- cleaned_data %>% group_by(pelkdur, pesex) %>% 
+  summarize(total = n()) %>% na.omit(duration_job_seeking)
+
+#Plot
+duration_job_seeking_plot_gender <- ggplot(na.omit(duration_job_seeking)) + 
+  geom_col(aes(x = pelkdur, y = total, fill = pesex), position = "identity", width = 0.8,
+           alpha = 0.8) +
+  labs(title = "Duration of Job Seeking in Total Sample by Gender", 
+       x = "Duration of Job Seeking (Weeks)", y = "Total Counts", fill = "Gender") + 
+  scale_fill_discrete(labels = c("Male", "Female"),, type = c("#62c8d3", "#007191" )) +
+  theme_minimal() +
+  theme(plot.title = element_text(face = "bold")) 
+duration_job_seeking_plot_gender
+#This is the output we expect when we run the nation gender plot function
+nation_gender_plot_function("Duration of job seeking")
+#The plots match
