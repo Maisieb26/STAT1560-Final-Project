@@ -13,6 +13,10 @@ nation_gender_test_function <- function(indicator) {
   #Cleaning data for male and female observations 
   cleaned_data_female <- cleaned_data %>% subset(pesex=="Female",)
   cleaned_data_male <- cleaned_data %>% subset(pesex=="Male",)
+
+  if(class(indicator) != "character") {
+    stop ("Input must be a character string")
+  }
   
   if (indicator == "Level of educational attainment") {
     
