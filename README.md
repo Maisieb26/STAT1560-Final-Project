@@ -50,7 +50,7 @@ To test the plot functions, I compared plots computed outside of the functions t
 
 #### Results Checks 
 
-
+To ensure that the results datasets were presenting the correct significance conclusions I computed the significance of indicators and locations externally and compared the result to the dataset. To test the nation dataset, I calculated the significance of the level of education nationwide, and compared this result that the nation results dataset computed. To test the statewide dataset, I calculated the significance of the reason for unemployment for California and compared this to the result that the statewide results dataset computed. Both checks passed. 
 
 #### Another dataset check
 
