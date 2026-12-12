@@ -38,6 +38,8 @@ The approach to constructing this pipeline ensured that code was behaving as exp
 
 #### Data Cleaning Checks
 
+The data cleaning process involved manipulating the data to be more readable, which involved converting variables to factors. To ensure that this was correctly completed, I checked that each variable was the expected class
+
 #### Functions Checks
 
 #### Results Checks 
@@ -59,6 +61,7 @@ One approach to conveying this program to a broader audience and making the tool
 Before running this analysis, ensure that you have installed and loaded the following packages.
 - Data Manipulation: dplyr
 - Data Visualization: ggplot2, ggtext
+- Tests and Checks: testthat
 
 ### Digital Sources
 - https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html
