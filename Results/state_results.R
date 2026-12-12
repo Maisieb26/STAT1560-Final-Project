@@ -27,7 +27,7 @@ state_results_dataset <- data.frame(
 )
 state_results_dataset
 
-#Running the tests for each state and each economic indicator 
+#Running the tests
 for(i in 1:51) {
   state <- state_results_dataset$states[i]
   
@@ -73,9 +73,11 @@ for(i in 1:51) {
   
 }
 
-#Loop that states the significant of each results, or if a result was unable to be calculated due to missingness 
+state_results_dataset[state_results_dataset == "NaN"] <- "Unable to compute"
+state_results_dataset
+
 for(i in 1:51) {
-  if(is.nan(state_results_dataset$Level.of.educational.attainment[i])) {
+  if(state_results_dataset$Level.of.educational.attainment[i] == "Unable to compute") {
     state_results_dataset$Level.of.educational.attainment[i] <- "Unable to compute"
   } else if(state_results_dataset$Level.of.educational.attainment[i] > 0.05) {
     state_results_dataset$Level.of.educational.attainment[i] <- "Nonsignificant"
@@ -83,7 +85,7 @@ for(i in 1:51) {
     state_results_dataset$Level.of.educational.attainment[i] <- "Significant"
   }
   
-  if(is.nan(state_results_dataset$College.credit.completed[i])) {
+  if(state_results_dataset$College.credit.completed[i] == "Unable to compute") {
     state_results_dataset$College.credit.completed[i] <- "Unable to compute"
   } else if(state_results_dataset$College.credit.completed[i] > 0.05) {
     state_results_dataset$College.credit.completed[i] <- "Nonsignificant"
@@ -91,7 +93,7 @@ for(i in 1:51) {
     state_results_dataset$College.credit.completed[i] <- "Significant"
   }
   
-  if(is.nan(state_results_dataset$Minimum.wage.flag[i])) {
+  if(state_results_dataset$Minimum.wage.flag[i] == "Unable to compute") {
     state_results_dataset$Minimum.wage.flag[i] <- "Unable to compute"
   } else if(state_results_dataset$Minimum.wage.flag[i] > 0.05) {
     state_results_dataset$Minimum.wage.flag[i] <- "Nonsignificant"
@@ -99,7 +101,7 @@ for(i in 1:51) {
     state_results_dataset$Minimum.wage.flag[i] <- "Significant"
   }
   
-  if(is.nan(state_results_dataset$Duration.of.job.seeking[i])) {
+  if(state_results_dataset$Duration.of.job.seeking[i] == "Unable to compute") {
     state_results_dataset$Duration.of.job.seeking[i] <- "Unable to compute"
   } else if(state_results_dataset$Duration.of.job.seeking[i] > 0.05) {
     state_results_dataset$Duration.of.job.seeking[i] <- "Nonsignificant"
@@ -109,7 +111,7 @@ for(i in 1:51) {
   
   #Skipped duration of layoff due to there not being enough observations
   
-  if(is.nan(state_results_dataset$Reason.for.unemployment[i])) {
+  if(state_results_dataset$Reason.for.unemployment[i] == "Unable to compute") {
     state_results_dataset$Reason.for.unemployment[i] <- "Unable to compute"
   } else if (state_results_dataset$Reason.for.unemployment[i] < 0.05) {
     state_results_dataset$Reason.for.unemployment[i] <- "Significant"
@@ -118,7 +120,7 @@ for(i in 1:51) {
   }
   
   
-  if(is.nan(state_results_dataset$More.than.one.job[i])) {
+  if(state_results_dataset$More.than.one.job[i] == "Unable to compute") {
     state_results_dataset$More.than.one.job[i] <- "Unable to compute"
   }
   else if(state_results_dataset$More.than.one.job[i] > 0.05) {
@@ -127,7 +129,7 @@ for(i in 1:51) {
     state_results_dataset$More.than.one.job[i] <- "Significant"
   }
   
-  if(is.nan(state_results_dataset$Usual.weekly.hours.at.main.job[i])) {
+  if(state_results_dataset$Usual.weekly.hours.at.main.job[i] == "Unable to compute") {
     state_results_dataset$Usual.weekly.hours.at.main.job[i] <- "Unable to compute"
   } else if(state_results_dataset$Usual.weekly.hours.at.main.job[i] > 0.05) {
     state_results_dataset$Usual.weekly.hours.at.main.job[i] <- "Nonsignificant"
@@ -135,7 +137,7 @@ for(i in 1:51) {
     state_results_dataset$Usual.weekly.hours.at.main.job[i] <- "Significant"
   }
   
-  if(is.nan(state_results_dataset$Telephone.access[i])) {
+  if(state_results_dataset$Telephone.access[i] == "Unable to compute") {
     state_results_dataset$Telephone.access[i] <- "Unable to compute"
   } else if(state_results_dataset$Telephone.access[i] > 0.05) {
     state_results_dataset$Telephone.access[i] <- "Nonsignificant"
@@ -143,7 +145,7 @@ for(i in 1:51) {
     state_results_dataset$Telephone.access[i] <- "Significant"
   }
   
-  if(is.nan(state_results_dataset$Weekly.earnings[i])) {
+  if(state_results_dataset$Weekly.earnings[i] == "Unable to compute") {
     state_results_dataset$Weekly.earnings[i] <- "Unable to compute"
   } else if(state_results_dataset$Weekly.earnings[i] > 0.05) {
     state_results_dataset$Weekly.earnings[i] <- "Nonsignificant"
