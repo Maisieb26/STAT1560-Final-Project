@@ -1,4 +1,4 @@
-#Data cleaning tests and checks
+#DATA CLEANING CHECKS
 #These checks should be completed after the data cleaning process
 
 #Checking that each variable is the right class
@@ -18,7 +18,7 @@ testthat::expect_equal(class(cleaned_data$peernwkp), "integer")
 testthat::expect_equal(class(cleaned_data$gediv), "factor")
 testthat::expect_equal(class(cleaned_data$gestfips), "factor")
 
-#Function checks
+#FUNCTION CHECKS
 #State test function
 #One known case is the minimum wage flag indicator in California
 chi_data <- cleaned_data %>% subset(gestfips == "CA", ) %>% select(pesex, prernmin)
