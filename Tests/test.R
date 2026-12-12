@@ -106,3 +106,29 @@ duration_job_seeking_plot_gender
 #This is the output we expect when we run the nation gender plot function
 nation_gender_plot_function("Duration of job seeking")
 #The plots match
+
+#RESULTS CHECK
+#It is important to check that the results datasets are correctly reporting the signficance of each comparison 
+
+#For the nationwide results, we can compare an external calculation to an indexed value in the results dataset
+#To test this, we can compute the signficance for the level of education attainment indicator individually, and compare it to the result stated in the dataframe 
+
+cleaned_data_female <- cleaned_data %>% subset(pesex=="Female",)
+cleaned_data_male <- cleaned_data %>% subset(pesex=="Male",)
+
+educational_test <- t.test(cleaned_data_male$peeduca,
+                           cleaned_data_female$peeduca, 
+                           alternative = "two.sided", 
+                           paired = FALSE)
+educational_test$p.value
+testthat::expect_equal(nation_results_dataset[1, 3], "Significant")
+#This test passes 
+
+#For the statewide results, we can compare an external calculation to an indexed value in the results dataset
+#To test this, we can compute the signficance for the reason for unemployment for California individually, and compare it to the result stated in the dataframe 
+chi_data <- cleaned_data %>% subset(gestfips == "CA", ) %>% select(pesex, pruntype)
+contingency_table <- table(chi_data$pesex, chi_data$pruntype)
+unemployment_reason_test <- chisq.test(contingency_table)
+unemployment_reason_test$p.value
+testthat:: expect_equal(state_results_dataset[5, 7], "Nonsignificant")
+#This test passes
