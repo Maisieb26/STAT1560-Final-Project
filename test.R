@@ -36,7 +36,7 @@ nation_gender_test_function("Height")
 state_gender_plot_function("Height", "NH")
 state_gender_test_function("Height", "NH")
 
-#FUNCTION CHECKS
+#FUNCTION CHECKS - STATISTICAL TEST FUNCTIONS
 #State test function
 #One known case is the minimum wage flag indicator in California
 chi_data <- cleaned_data %>% subset(gestfips == "CA", ) %>% select(pesex, prernmin)
@@ -64,3 +64,7 @@ educational_test$p.value
 testthat:: expect_equal(nation_gender_test_function("Level of educational attainment"),
                         educational_test$p.value)
 #This holds, demonstrating that the function is behaving as expected
+
+#FUNCTION CHECKS - PLOT FUNCTIONS
+#These checks ensure that the output of the plot functions matches expected results
+
