@@ -70,7 +70,7 @@ One significant limitation of this data analysis is the substantial missingness 
 ### Future Directions
 One approach to conveying this program to a broader audience and making the tools more accessible is to convert these functions into an app. I have designed an app layout that could be used to easily convey the results of this analysis. 
 
-<img width="735" height="444" alt="Screenshot 2026-12-09 at 7 47 31 PM" src="https://github.com/user-attachments/assets/d036d4e1-194e-462b-8102-f9987e285cea" />
+<img width="856" height="478" alt="Screenshot 2026-12-13 at 12 14 22 PM" src="https://github.com/user-attachments/assets/547574e7-475b-4fba-837c-a1230b581486" />
 
 ### Libraries
 Before running this analysis, ensure that you have installed and loaded the following packages.
