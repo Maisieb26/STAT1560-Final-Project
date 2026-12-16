@@ -1,5 +1,6 @@
 Data Dictionary
 The raw CSV file was cleaned to include the following variables that are relevant to this analysis. 
+More detailed information regarding Current Population Survey variable keys and levels of categorical variables can be found on the Census Bureau website. 
 
 Location Indicators
 
